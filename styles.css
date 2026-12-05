@@ -166,3 +166,40 @@ h1{font-size:30px}
 @media(max-width:1240px){
 .reels-row{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),transparent 100%)}
 }
+
+/* ---- paid card v2: pure flow, no fixed heights, no absolute positioning ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.paid-card{grid-template-columns:.85fr 1.15fr}
+.paid-visual{position:relative;overflow:hidden;background:#0a0f1c;border-inline-end:1px solid rgba(245,158,11,.18);min-height:0}
+.paid-visual picture{display:block;height:100%}
+.paid-visual img{display:block;width:100%;height:100%;object-fit:cover}
+.paid-body{padding:26px 28px}
+.paid-body h3{font-size:20px;line-height:1.5;margin:0 0 10px}
+.paid-sub{font-size:13.5px;line-height:1.85;margin:0 0 18px;color:#9aa9c4}
+.paid-list{display:block;margin:0 0 20px;padding:0;list-style:none}
+.paid-list li{display:block;margin:0 0 10px;padding-inline-start:22px;line-height:1.8}
+.paid-list li:last-child{margin-bottom:0}
+.paid-buy{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:0 0 16px}
+.price{display:flex;flex-direction:column;gap:4px;line-height:1.5}
+.price-value{font-size:22px;line-height:1.35}
+.price-hint{font-size:11px;line-height:1.6}
+.paid-note{margin:0;line-height:1.95}
+@media(max-width:760px){
+ .paid-card{grid-template-columns:1fr}
+ .paid-visual{aspect-ratio:auto;min-height:0;border-inline-end:0;border-bottom:1px solid rgba(245,158,11,.18)}
+ .paid-visual picture{height:auto}
+ .paid-visual img{height:auto;object-fit:contain}
+ .paid-body{padding:20px 18px 22px}
+ .paid-body h3{font-size:17px;line-height:1.6}
+ .paid-buy{display:block}
+ .paid-buy .price{margin-bottom:14px}
+ .paid-buy .btn{display:flex;width:100%;justify-content:center;text-align:center}
+}
+/* ---- footer social ---- */
+.foot-social{display:flex;gap:10px;align-items:center}
+.social-btn{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#cfd9ea;transition:.2s}
+.social-btn svg{width:20px;height:20px;fill:currentColor}
+.social-btn:hover{transform:translateY(-2px)}
+.social-btn.wa:hover{color:#25d366;border-color:rgba(37,211,102,.5);background:rgba(37,211,102,.12)}
+.social-btn.tt:hover{color:#22d3ee;border-color:rgba(34,211,238,.5);background:rgba(34,211,238,.12)}
+@media(max-width:680px){.foot{flex-direction:column;align-items:flex-start;gap:14px}}
