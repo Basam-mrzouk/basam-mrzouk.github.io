@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://basam-mrzouk.github.io/sitemap.xml
