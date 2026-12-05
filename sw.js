@@ -1,5 +1,5 @@
-const CACHE = 'msc-v8';
-const CORE = ['/', '/index.html', '/styles.css?v=8', '/app.js?v=8', '/manifest.webmanifest?v=8', '/assets/icon-192.png?v=8', '/assets/icon-512.png?v=8'];
+const CACHE = 'msc-v9';
+const CORE = ['/', '/index.html', '/styles.css?v=9', '/app.js?v=9', '/manifest.webmanifest?v=9', '/assets/icon-192.png?v=9', '/assets/icon-512.png?v=9'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
