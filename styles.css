@@ -203,3 +203,5 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .social-btn.wa:hover{color:#25d366;border-color:rgba(37,211,102,.5);background:rgba(37,211,102,.12)}
 .social-btn.tt:hover{color:#22d3ee;border-color:rgba(34,211,238,.5);background:rgba(34,211,238,.12)}
 @media(max-width:680px){.foot{flex-direction:column;align-items:flex-start;gap:14px}}
+.cta-mini{display:none}
+@media(max-width:430px){.cta-full{display:none}.cta-mini{display:inline}.container{padding-inline:14px}.nav{gap:8px}}
