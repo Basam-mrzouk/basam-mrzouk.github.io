@@ -219,3 +219,28 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  .paid-preview{margin:0 0 18px}
  .paid-preview-label{font-size:12.5px;margin-bottom:8px}
 }
+
+/* ---- paid card v3: approved poster as the course cover, sale switch on the section ---- */
+.paid-card{display:grid;grid-template-columns:1fr;border:1px solid rgba(245,158,11,.28);border-radius:22px;overflow:hidden;background:linear-gradient(140deg,rgba(245,158,11,.07),rgba(99,102,241,.07) 55%,#0b1120)}
+.paid-cover{background:#0a0f1c;border-bottom:1px solid rgba(245,158,11,.18);line-height:0}
+.paid-cover img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
+.paid-body{display:grid;grid-template-columns:1.15fr .85fr;gap:26px 32px;padding:26px 28px 28px;align-items:start}
+.paid-copy,.paid-side{min-width:0}
+.paid-pay{margin:0 0 14px;display:grid;gap:6px}
+.paid-pay-line{margin:0;font-size:13.5px;line-height:1.9;color:#c3cfe2}
+.paid-pay-line b{color:#e6eefc;font-weight:800}
+.paid-num{display:inline-block;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#fbbf24;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.35);border-radius:8px;padding:1px 8px;direction:ltr;unicode-bidi:isolate;letter-spacing:.04em}
+.paid-soon{margin:0 0 12px;font-size:13px;line-height:1.9;color:#9aa9c4}
+#paid[data-sale="open"] .paid-soon{display:none}
+#paid[data-sale="closed"] .paid-buy,
+#paid[data-sale="closed"] .paid-pay,
+#paid[data-sale="closed"] .paid-note{display:none}
+#paid[data-sale="closed"] .paid-pill::after{content:" — قريب"}
+@media(max-width:900px){
+ .paid-body{grid-template-columns:1fr;gap:20px;padding:20px 18px 22px}
+ .paid-copy,.paid-side{min-width:0}
+ .paid-buy{display:block}
+ .paid-buy .price{margin-bottom:14px}
+ .paid-buy .btn{display:flex;width:100%;justify-content:center;text-align:center}
+ .paid-pay-line{font-size:13px}
+}
