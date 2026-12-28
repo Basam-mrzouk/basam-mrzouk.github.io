@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بسام مرزوق | تصميم مواقع ومتاجر إلكترونية — أجا والمنصورة</title>
+<meta name="description" content="بسام مرزوق، مطور ويب من أجا: صفحات ومتاجر إلكترونية للمحلات والكافيهات والعيادات في أجا والمنصورة من 700 لـ 1500 جنيه، مشاريع تخرج كاملة، كورس فرونت إند مسجّل، وكورسات برمجة للأطفال.">
+<meta name="theme-color" content="#070a13">
+<meta property="og:type" content="website">
+<meta property="og:title" content="بسام مرزوق | تصميم مواقع ومتاجر إلكترونية">
+<meta property="og:description" content="صفحات ومتاجر إلكترونية للمحلات والكافيهات والعيادات في أجا والمنصورة — من 700 لـ 1500 جنيه.">
+<meta property="og:image" content="https://basam-mrzouk.github.io/assets/avatar.jpg">
+<meta property="og:url" content="https://basam-mrzouk.github.io/services/">
+<link rel="icon" href="../assets/icon-192.png?v=10">
+<link rel="apple-touch-icon" href="../assets/icon-180.png?v=10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#070a13; --panel:#0c1322; --panel2:#0a101d;
+  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --ink:#eef3fc; --muted:#9fadc7; --muted2:#7d8cab;
+  --cyan:#22d3ee; --indigo:#6366f1; --wa:#25d366;
+  --wrap:1120px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(760px 460px at 88% -8%,rgba(99,102,241,.26),transparent 62%),
+    radial-gradient(620px 380px at 4% 2%,rgba(34,211,238,.14),transparent 60%);
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0;letter-spacing:-.2px}
+p{margin:0}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+.latin{font-family:'Space Grotesk',sans-serif;direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:60;backdrop-filter:blur(18px);background:rgba(7,10,19,.78);border-bottom:1px solid var(--line)}
+.hd-in{display:flex;align-items:center;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1.5px solid rgba(34,211,238,.6);box-shadow:0 6px 20px rgba(34,211,238,.22);flex:0 0 auto}
+.brand b{display:block;font-size:15px;font-weight:800;white-space:nowrap}
+.brand small{display:block;font-size:11.5px;color:var(--muted2);margin-top:-3px}
+.nav{display:none;gap:24px;margin-inline-start:auto;font-size:14px;color:#c6d1e5}
+.nav a:hover{color:#fff}
+.hd .btn{margin-inline-start:auto;padding:9px 15px;font-size:13px}
+.nav + .btn{margin-inline-start:14px;padding:10px 20px;font-size:14px}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 24px;font-weight:700;font-size:15px;transition:.22s;white-space:nowrap;border:1px solid transparent}
+.btn svg{flex:0 0 auto}
+.btn-wa{background:var(--wa);color:#04160b;box-shadow:0 14px 34px -14px rgba(37,211,102,.9)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 18px 40px -14px rgba(37,211,102,.95)}
+.btn-ghost{border-color:var(--line2);background:rgba(255,255,255,.04);color:var(--ink)}
+.btn-ghost:hover{border-color:rgba(34,211,238,.55);background:rgba(34,211,238,.09)}
+.btn-sm{padding:10px 18px;font-size:13.5px}
+
+/* ---------- hero ---------- */
+.hero{padding:44px 0 8px}
+.hero-grid{display:grid;gap:34px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:#b9c6dd;border:1px solid var(--line);background:rgba(255,255,255,.035);padding:6px 13px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--wa);box-shadow:0 0 10px var(--wa)}
+.hero h1{font-size:clamp(27px,7vw,46px);font-weight:900;margin:16px 0 14px;line-height:1.36}
+.hl{display:inline-block;background:linear-gradient(115deg,#22d3ee,#818cf8 70%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.lead{font-size:clamp(14.5px,3.7vw,17px);color:var(--muted);max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:24px}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;padding:18px 0 0;margin:22px 0 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.trust li{display:flex;align-items:center;gap:7px}
+.trust svg{color:var(--cyan);flex:0 0 auto}
+
+.hero-art{position:relative;display:flex;justify-content:center;padding:6px 0 10px}
+.portrait{position:relative;width:min(300px,74vw);aspect-ratio:1;border-radius:50%;padding:6px;background:conic-gradient(from 210deg,rgba(34,211,238,.85),rgba(99,102,241,.85),rgba(34,211,238,.15),rgba(34,211,238,.85));box-shadow:0 40px 90px -40px rgba(34,211,238,.55)}
+.portrait img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.hero-art .chip{position:absolute;font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;direction:ltr;padding:7px 13px;border-radius:999px;background:rgba(12,19,34,.92);border:1px solid var(--line2);color:#dbe6f7;backdrop-filter:blur(6px);box-shadow:0 10px 24px -12px rgba(0,0,0,.9)}
+.c1{top:6%;inset-inline-start:2%}
+.c2{bottom:16%;inset-inline-start:0}
+.c3{bottom:2%;inset-inline-end:6%;color:#7ee7f7;border-color:rgba(34,211,238,.45)}
+.hero-art .tag{position:absolute;bottom:-6px;inset-inline-start:50%;transform:translateX(50%);background:rgba(12,19,34,.95);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:12px;color:var(--muted);white-space:nowrap}
+
+/* ---------- sections ---------- */
+.section{padding:58px 0}
+.section-alt{background:linear-gradient(180deg,rgba(255,255,255,.024),transparent)}
+.shead{max-width:660px;margin-bottom:26px}
+.shead h2{font-size:clamp(22px,5.6vw,36px);font-weight:900;margin:10px 0 10px}
+.shead p{color:var(--muted);font-size:15px}
+.kicker{font-size:12.5px;font-weight:700;color:var(--cyan);letter-spacing:.4px}
+
+/* ---------- offers ---------- */
+.offers{display:grid;gap:14px}
+.card{position:relative;background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:18px;padding:22px 20px;display:flex;flex-direction:column;transition:.25s;overflow:hidden}
+.card::after{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--cyan),var(--indigo));opacity:.75}
+.card:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.4);box-shadow:0 26px 54px -30px rgba(34,211,238,.5)}
+.card .num{font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;color:var(--muted2);letter-spacing:1px}
+.card h3{font-size:18px;font-weight:800;margin:6px 0 8px}
+.price{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;font-size:13px;font-weight:800;color:#04121a;background:linear-gradient(120deg,#22d3ee,#7dd3fc);padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.price.ask{background:rgba(34,211,238,.12);color:#8ee8f7;border:1px solid rgba(34,211,238,.35)}
+.card p{color:var(--muted);font-size:13.8px;margin-bottom:12px}
+.card ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:7px}
+.card li{position:relative;padding-inline-start:20px;font-size:13.5px;color:#c8d3e6}
+.card li::before{content:"";position:absolute;inset-inline-start:0;top:11px;width:8px;height:8px;border-radius:2px;background:linear-gradient(135deg,var(--cyan),var(--indigo))}
+.card .btn{margin-top:auto;align-self:flex-start}
+
+/* ---------- work ---------- */
+.work{display:grid;gap:16px}
+.shot{display:block;background:linear-gradient(180deg,#0e1729,#0a111e);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}
+.shot:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.4);box-shadow:0 26px 54px -30px rgba(34,211,238,.45)}
+.shot .img{aspect-ratio:16/10;overflow:hidden;background:#0a0f1c}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:.45s}
+.shot:hover img{transform:scale(1.03)}
+.shot .body{padding:16px 18px 18px}
+.shot b{display:block;font-size:16px;font-weight:800}
+.shot span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.shot .go{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;font-weight:700;color:#7ee7f7}
+
+/* ---------- steps ---------- */
+.steps{display:grid;gap:14px;counter-reset:s}
+.step{background:rgba(255,255,255,.028);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step b{display:flex;align-items:center;gap:10px;font-size:15.5px;font-weight:800;margin-bottom:6px}
+.step b i{font-family:'Space Grotesk',sans-serif;font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:14px;font-weight:700;color:#04121a;background:linear-gradient(135deg,#22d3ee,#818cf8);flex:0 0 auto}
+.step p{color:var(--muted);font-size:13.8px}
+
+/* ---------- about ---------- */
+.about{display:grid;gap:22px}
+.about-txt p{color:var(--muted);font-size:15px;margin-bottom:12px}
+.facts{display:grid;gap:10px;margin:0}
+.fact{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:start;background:rgba(255,255,255,.028);border:1px solid var(--line);border-radius:14px;padding:13px 15px}
+.fact dt{font-size:12px;color:var(--muted2);font-weight:700}
+.fact dd{margin:0;font-size:13.6px;color:#dbe6f7;grid-column:1/-1;margin-top:-4px}
+
+/* ---------- final cta ---------- */
+.final{position:relative;border-radius:22px;overflow:hidden;padding:34px 22px;text-align:center;background:linear-gradient(135deg,rgba(34,211,238,.16),rgba(99,102,241,.2));border:1px solid rgba(34,211,238,.28)}
+.final h2{font-size:clamp(21px,5.2vw,32px);font-weight:900}
+.final p{color:#c3cfe2;font-size:14.5px;margin:10px auto 22px;max-width:46ch}
+.final .phone{display:block;margin-top:14px;font-family:'Space Grotesk',sans-serif;font-size:14px;color:#cbd5e1;direction:ltr}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);margin-top:26px;padding:26px 0 100px}
+.f-in{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;font-size:13px;color:var(--muted2)}
+.f-links{display:flex;gap:18px;flex-wrap:wrap}
+.f-links a:hover{color:#fff}
+
+/* ---------- mobile sticky bar ---------- */
+.mbar{position:fixed;inset-inline:0;bottom:0;z-index:70;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(7,10,19,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex}
+.mbar .btn{width:100%}
+
+@media(min-width:620px){
+  .offers{grid-template-columns:1fr 1fr}
+  .work{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .facts{grid-template-columns:1fr 1fr}
+}
+@media(min-width:900px){
+  .nav{display:flex}
+  .hd .btn{margin-inline-start:0}
+  .hero{padding:74px 0 24px}
+  .hero-grid{grid-template-columns:1.12fr .88fr;gap:46px}
+  .hero-art{padding:0}
+  .portrait{width:min(360px,100%)}
+  .section{padding:78px 0}
+  .work{grid-template-columns:repeat(3,1fr)}
+  .about{grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+  .card{padding:26px 24px}
+  .mbar{display:none}
+  footer{padding-bottom:30px}
+}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top">
+      <img src="../assets/avatar.jpg?v=10" alt="بسام مرزوق">
+      <span><b>بسام مرزوق</b><small>تصميم وتطوير مواقع</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#services">الخدمات</a>
+      <a href="#work">أعمالي</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a href="#about">عني</a>
+    </nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener">واتساب</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i></i> متاح لشغل جديد — أجا والمنصورة</span>
+        <h1>مواقع ومتاجر إلكترونية<br><span class="hl">بتخلي محلك يبان.</span></h1>
+        <p class="lead">صفحة تعريفية أو متجر كامل لمحلك أو الكافيه أو العيادة، بتشتغل بسرعة على الموبايل، والعميل يوصلك على واتساب بضغطة واحدة. من 700 جنيه، وجاهزة في كام يوم.</p>
+        <div class="cta">
+          <a class="btn btn-wa" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.6-1.4-.4-2 .1-.5.6-1.1 1-1.3.2-.1.4-.1.6-.1h.4c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.3.3-.1.6.4.7 1 1.3 1.6 1.8.4.3.8.5 1.1.6.2.1.4.1.6-.1l.7-.8c.1-.2.3-.2.5-.1l1.6.8c.3.1.4.2.4.4 0 .1 0 .6-.2 1.1Z"/></svg>
+            كلمني على واتساب
+          </a>
+          <a class="btn btn-ghost" href="#work">شوف شغل عملته</a>
+        </div>
+        <ul class="trust">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> تصميم يدوي مش قالب جاهز</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> تدفع بعد ما تشوف الصفحة</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> من أجا والمنصورة</li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <div class="portrait"><img src="../assets/avatar.jpg?v=10" alt="صورة بسام مرزوق"></div>
+        <span class="chip c1">HTML · CSS · JS</span>
+        <span class="chip c2">React</span>
+        <span class="chip c3">Laravel</span>
+        <span class="tag">بسام مرزوق — مطور ويب</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="shead">
+        <span class="kicker">الخدمات</span>
+        <h2>أربع حاجات أقدر أعملهالك</h2>
+        <p>كل حاجة بسعر واضح من الأول، ومفيش مفاجآت في الآخر.</p>
+      </div>
+      <div class="offers">
+
+        <article class="card">
+          <span class="num">01</span>
+          <h3>صفحات ومتاجر إلكترونية</h3>
+          <span class="price">من 700 لـ 1500 جنيه</span>
+          <p>لمحلات، كافيهات، عيادات، ورش ومشاريع صغيرة في أجا والمنصورة.</p>
+          <ul>
+            <li>صفحة تعريفية بالاسم والصور ومواعيد العمل</li>
+            <li>منيو أو قائمة خدمات بالأسعار</li>
+            <li>زرار واتساب واتجاهات على خرائط جوجل</li>
+            <li>متجر كامل بالصور والأسعار لو محتاج</li>
+            <li>سريعة على الموبايل ومظبوطة على جوجل</li>
+          </ul>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B5%D9%81%D8%AD%D8%A9%20%D9%84%D9%85%D8%AD%D9%84%D9%8A" target="_blank" rel="noopener">عايز صفحة لمحلي</a>
+        </article>
+
+        <article class="card">
+          <span class="num">02</span>
+          <h3>مشاريع التخرج</h3>
+          <span class="price ask">السعر حسب المشروع</span>
+          <p>لطلبة الكليات والمعاهد اللي محتاجين مشروع ويب يخلص صح.</p>
+          <ul>
+            <li>بناء التطبيق كامل أو جزء منه</li>
+            <li>التقرير مكتوب ومنسق</li>
+            <li>رسومات <span class="latin">ERD</span> و <span class="latin">DFD</span> و <span class="latin">Flowchart</span></li>
+            <li>شرح مسجّل للمناقشة</li>
+            <li>متابعة معاك لحد التسليم</li>
+          </ul>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B1%D8%AC" target="_blank" rel="noopener">محتاج مساعدة في مشروعي</a>
+        </article>
+
+        <article class="card">
+          <span class="num">03</span>
+          <h3>كورس الفرونت إند</h3>
+          <span class="price">250 جنيه — دفعة واحدة</span>
+          <p>كورس مسجّل بالعربي من الصفر لحد مشروع كامل، تفتحه وقت ما تحب.</p>
+          <ul>
+            <li>10 دروس مسجّلة بالعربي</li>
+            <li><span class="latin">HTML</span> و <span class="latin">CSS</span> و <span class="latin">JavaScript</span> و <span class="latin">React</span></li>
+            <li>مشروع متجر إلكتروني كامل في الآخر</li>
+            <li>كود المشروع النهائي توصلك مع الكورس</li>
+            <li>الوصول بعد الدفع على واتساب مباشرة</li>
+          </ul>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D9%83%D9%88%D8%B1%D8%B3%20%D8%A7%D9%84%D9%81%D8%B1%D9%88%D9%86%D8%AA%20%D8%A5%D9%86%D8%AF" target="_blank" rel="noopener">عايز أشترك في الكورس</a>
+        </article>
+
+        <article class="card">
+          <span class="num">04</span>
+          <h3>كورسات برمجة للأطفال</h3>
+          <span class="price ask">أونلاين — كلّمني للمواعيد</span>
+          <p>حصص أونلاين بسيطة وممتعة، الطفل بيبني بإيده من أول حصة.</p>
+          <ul>
+            <li>شرح بسيط على قد سن الطفل</li>
+            <li>كل حصة فيها مشروع صغير يخلصها</li>
+            <li>أول صفحة ويب يعملها بنفسه</li>
+            <li>متابعة مع ولي الأمر بعد كل حصة</li>
+          </ul>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84" target="_blank" rel="noopener">عايز أعرف عن كورس الأطفال</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="work">
+    <div class="wrap">
+      <div class="shead">
+        <span class="kicker">أعمالي</span>
+        <h2>شغل حقيقي، مش صور من النت</h2>
+        <p>دي صفحات شغالة دلوقتي — اضغط عليها وشوفها بنفسك على الموبايل.</p>
+      </div>
+      <div class="work">
+
+        <a class="shot" href="https://basam-mrzouk.github.io/demo/sweets/" target="_blank" rel="noopener">
+          <div class="img"><img src="sweets.jpg" alt="صفحة محل حلويات شرقية — المنيو والأسعار وزرار الطلب على واتساب" loading="lazy" width="1200" height="750"></div>
+          <div class="body">
+            <b>حلواني الأصيل</b>
+            <span>صفحة محل حلويات في المنصورة: منيو وأسعار وطلب على واتساب.</span>
+            <span class="go">شوف الصفحة ←</span>
+          </div>
+        </a>
+
+        <a class="shot" href="https://wasl-el-qarya.vercel.app/" target="_blank" rel="noopener">
+          <div class="img"><img src="meshwari.jpg" alt="تطبيق مشواري للتوصيل داخل القرى" loading="lazy" width="1200" height="750"></div>
+          <div class="body">
+            <b>مشواري</b>
+            <span>تطبيق توصيل للقرى: العميل يطلب والسواق يوصّل، مع تتبع على الخريطة.</span>
+            <span class="go">شوف التطبيق ←</span>
+          </div>
+        </a>
+
+        <a class="shot" href="https://basam-mrzouk.github.io/" target="_blank" rel="noopener">
+          <div class="img"><img src="site.jpg" alt="موقع كورسات البرمجة بالعربي" loading="lazy" width="1200" height="750"></div>
+          <div class="body">
+            <b>موقع كورساتي</b>
+            <span>موقع قناتي على يوتيوب، بكل البلاي ليستات في مكان واحد.</span>
+            <span class="go">شوف الموقع ←</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="shead">
+        <span class="kicker">إزاي بنشتغل</span>
+        <h2>ثلاث خطوات وخلاص</h2>
+        <p>من غير اجتماعات ولا كلام كتير — كله على واتساب.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b><i>1</i> كلّمني وقولّي نشاطك</b>
+          <p>ابعتلي على واتساب اسم المحل ونشاطه والصورة اللي تحبها، والسعر اللي في دماغك.</p>
+        </div>
+        <div class="step">
+          <b><i>2</i> أعملك التصور والسعر النهائي</b>
+          <p>أبعتلك شكل الصفحة والسعر النهائي قبل ما أبدأ، وتوافق عليه الأول.</p>
+        </div>
+        <div class="step">
+          <b><i>3</i> تستلم الصفحة شغالة</b>
+          <p>تستلم لينك الصفحة جاهز على الموبايل والكمبيوتر، وبعدها نتفق على الدفع.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="wrap about">
+      <div class="about-txt">
+        <span class="kicker">عني</span>
+        <h2 style="font-size:clamp(22px,5.6vw,36px);font-weight:900;margin:10px 0 14px">مين بسام؟</h2>
+        <p>أنا بسام مرزوق، مطور ويب من أجا. خريج بكالوريوس نظم معلومات الأعمال <span class="latin">BIS</span> دفعة 2025 من معهد دلتا العالي للحاسبات.</p>
+        <p>اشتغلت مبيعات في محل أدوات تغليف في أجا، وعارف يعني إيه صاحب محل عايز عميل يدخل ويشتري — عشان كده الصفحة اللي بعملها مش شكل بس، دي بتوصل العميل على واتساب في خطوة واحدة.</p>
+        <p>واشتغلت مطور ويب ريموت في شركة أزرق، وبعمل كورسات برمجة بالعربي على يوتيوب للناس اللي بتبدأ من الصفر.</p>
+        <div class="cta" style="margin-top:18px">
+          <a class="btn btn-wa" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener">اتكلم معايا</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt>التعليم</dt><dd>بكالوريوس نظم معلومات الأعمال <span class="latin">BIS</span> — 2025</dd></div>
+        <div class="fact"><dt>الشغل</dt><dd>مبيعات في أجا · مطور ويب ريموت في شركة أزرق</dd></div>
+        <div class="fact"><dt>التقنيات</dt><dd><span class="latin">Laravel</span> · <span class="latin">React</span> · <span class="latin">JavaScript</span></dd></div>
+        <div class="fact"><dt>المحتوى</dt><dd>قناة يوتيوب لتعليم البرمجة بالعربي</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="final">
+        <h2>عندك محل أو كافيه أو عيادة؟</h2>
+        <p>ابعتلي رسالة على واتساب بقولّي نشاطك، وأنا أرجعلك بشكل الصفحة والسعر النهائي قبل ما نبدأ.</p>
+        <a class="btn btn-wa" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.6-1.4-.4-2 .1-.5.6-1.1 1-1.3.2-.1.4-.1.6-.1h.4c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.3.3-.1.6.4.7 1 1.3 1.6 1.8.4.3.8.5 1.1.6.2.1.4.1.6-.1l.7-.8c.1-.2.3-.2.5-.1l1.6.8c.3.1.4.2.4.4 0 .1 0 .6-.2 1.1Z"/></svg>
+          كلّمني على واتساب
+        </a>
+        <span class="phone">01013624217</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap f-in">
+    <span>© 2026 بسام مرزوق — أجا، الدقهلية</span>
+    <div class="f-links">
+      <a href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener">واتساب</a>
+      <a href="https://www.youtube.com/@bassamxcode-online" target="_blank" rel="noopener">يوتيوب</a>
+      <a href="https://www.tiktok.com/@bassam_marzouk" target="_blank" rel="noopener">تيك توك</a>
+      <a href="https://basam-mrzouk.github.io/" target="_blank" rel="noopener">موقع الكورسات</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-wa" href="https://wa.me/201013624217?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A8%D8%B3%D8%A7%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.6-1.4-.4-2 .1-.5.6-1.1 1-1.3.2-.1.4-.1.6-.1h.4c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.3.3-.1.6.4.7 1 1.3 1.6 1.8.4.3.8.5 1.1.6.2.1.4.1.6-.1l.7-.8c.1-.2.3-.2.5-.1l1.6.8c.3.1.4.2.4.4 0 .1 0 .6-.2 1.1Z"/></svg>
+    كلمني على واتساب
+  </a>
+</div>
+
+</body>
+</html>
